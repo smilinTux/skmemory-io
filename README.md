@@ -30,7 +30,7 @@ SKMemory is a universal memory system for AI agents that provides:
 | **Lazy Loading** | Only relevant memories loaded into context (saves tokens) |
 | **Multi-Agent** | Create agents from template: `cp -a lumina-template jarvis` |
 | **Sync-Enabled** | All memories in `~/.skcapstone/` sync via Syncthing |
-| **Deep Search** | `skmemory search-deep "project gentis"` |
+| **Deep Search** | `skmemory search-deep "project atlas"` |
 | **UUID Naming** | Conflict-free file naming across devices |
 
 ## Quick Start
