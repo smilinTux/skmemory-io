@@ -2,7 +2,7 @@
   "repo": "smilinTux/skmemory",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/skmemory --out docs-manifest.json",
   "docs": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "BACKUP_SOP.md",
-      "title": "BACKUP SOP"
+      "title": "SOP: automated skmemory backups"
     },
     {
       "name": "DERIVED_STORE_INVENTORY.md",
@@ -31,11 +31,11 @@
     },
     {
       "name": "MISSION.md",
-      "title": "MISSION"
+      "title": "Mission"
     },
     {
       "name": "PQC_SEALING.md",
-      "title": "PQC SEALING"
+      "title": "At-Rest Sealing Seam (PQC-ready)"
     },
     {
       "name": "PROVENANCE_AND_CLOSURE_DESIGN.md",
@@ -47,15 +47,15 @@
     },
     {
       "name": "SHADOW_READ.md",
-      "title": "SHADOW READ"
+      "title": "Shadow-read parity (SKMEM-R-11)"
     },
     {
       "name": "admission_policy.md",
-      "title": "Admission Policy"
+      "title": "skmemory — admission policy"
     },
     {
       "name": "skmem-pg-local-rebuild-remediation.md",
-      "title": "Skmem Pg Local Rebuild Remediation"
+      "title": "skmem-pg Remediation Plan — prb-6f069c5e (streaming-replication → local-per-node rebuild)"
     }
   ]
 }
